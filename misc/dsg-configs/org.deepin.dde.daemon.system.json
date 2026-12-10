@@ -1,0 +1,26 @@
+{
+  "magic": "dsg.config.meta",
+  "version": "1.0",
+  "contents": {
+    "customWallpaperMaximum": {
+      "value": 20,
+      "serial":0,
+      "flags" : ["global"],
+      "name": "customWallpaperMaximum",
+      "name[zh_CN]": "用户壁纸最大保存数量",
+      "description": "Maximum Custom Wallpaper Limit",
+      "permissions": "readwrite",
+      "visibility": "private"
+    },
+    "cameraPrivacyEnabled": {
+      "value": false,
+      "serial": 0,
+      "flags": ["global"],
+      "name": "cameraPrivacyEnabled",
+      "name[zh_CN]": "摄像头隐私开关",
+      "description": "Whether the camera hardware privacy switch is enabled",
+      "permissions": "readwrite",
+      "visibility": "private"
+    }
+  }
+}

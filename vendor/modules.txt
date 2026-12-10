@@ -1,0 +1,267 @@
+# github.com/adrg/xdg v0.5.3
+## explicit; go 1.19
+github.com/adrg/xdg
+github.com/adrg/xdg/internal/pathutil
+github.com/adrg/xdg/internal/userdirs
+# github.com/davecgh/go-spew v1.1.1
+## explicit
+github.com/davecgh/go-spew/spew
+# github.com/fsnotify/fsnotify v1.8.0
+## explicit; go 1.17
+github.com/fsnotify/fsnotify
+github.com/fsnotify/fsnotify/internal
+# github.com/godbus/dbus/v5 v5.1.0
+## explicit; go 1.12
+github.com/godbus/dbus/v5
+github.com/godbus/dbus/v5/introspect
+github.com/godbus/dbus/v5/prop
+# github.com/google/go-cmp v0.6.0
+## explicit; go 1.13
+github.com/google/go-cmp/cmp
+github.com/google/go-cmp/cmp/internal/diff
+github.com/google/go-cmp/cmp/internal/flags
+github.com/google/go-cmp/cmp/internal/function
+github.com/google/go-cmp/cmp/internal/value
+# github.com/gosexy/gettext v0.0.0-20160830220431-74466a0a0c4a
+## explicit
+github.com/gosexy/gettext
+# github.com/josharian/native v1.1.0
+## explicit; go 1.13
+github.com/josharian/native
+# github.com/jouyouyun/hardware v0.1.8
+## explicit
+github.com/jouyouyun/hardware/dmi
+github.com/jouyouyun/hardware/utils
+# github.com/kr/pretty v0.2.1
+## explicit; go 1.12
+github.com/kr/pretty
+# github.com/kr/text v0.1.0
+## explicit
+github.com/kr/text
+# github.com/linuxdeepin/dde-api v0.0.0-20260511093853-07ca3f2f1232 => ../dde-api
+## explicit; go 1.20
+github.com/linuxdeepin/dde-api/dxinput
+github.com/linuxdeepin/dde-api/dxinput/common
+github.com/linuxdeepin/dde-api/dxinput/kwayland
+github.com/linuxdeepin/dde-api/dxinput/utils
+github.com/linuxdeepin/dde-api/inhibit_hint
+github.com/linuxdeepin/dde-api/lang_info
+github.com/linuxdeepin/dde-api/language_support
+github.com/linuxdeepin/dde-api/soundutils
+github.com/linuxdeepin/dde-api/userenv
+github.com/linuxdeepin/dde-api/wayland
+github.com/linuxdeepin/dde-api/wayland/core
+# github.com/linuxdeepin/go-dbus-factory v0.0.0-20260804093636-709f57a20d4a
+## explicit; go 1.20
+github.com/linuxdeepin/go-dbus-factory/object_manager
+github.com/linuxdeepin/go-dbus-factory/org.desktopspec.ConfigManager
+github.com/linuxdeepin/go-dbus-factory/session/com.deepin.wm
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.EventLog1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.ambientbrightness1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.application1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.audio1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.controlcenter1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.daemon.dock1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.display1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.kwayland1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.network1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.sessionmanager1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.sessionwatcher1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.xsettings1
+github.com/linuxdeepin/go-dbus-factory/session/org.desktopspec.applicationmanager1
+github.com/linuxdeepin/go-dbus-factory/session/org.freedesktop.dbus
+github.com/linuxdeepin/go-dbus-factory/session/org.freedesktop.notifications
+github.com/linuxdeepin/go-dbus-factory/session/org.kde.kwin
+github.com/linuxdeepin/go-dbus-factory/session/org.mpris.mediaplayer2
+github.com/linuxdeepin/go-dbus-factory/system/com.deepin.udcp.iam
+github.com/linuxdeepin/go-dbus-factory/system/org.bluez
+github.com/linuxdeepin/go-dbus-factory/system/org.bluez.obex
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.accounts1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.airplanemode1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.authenticate1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.backlighthelper1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.bluetooth1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.bluetooth1.agent
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.daemon1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.display1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.gesture1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.inputdevices1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.lastore1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.localehelper1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.power1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.soundthemeplayer1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.systeminfo1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.timedate1
+github.com/linuxdeepin/go-dbus-factory/system/org.deepin.dde.uadp1
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.dbus
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.geoclue2
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.hostname1
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.login1
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.networkmanager
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.policykit1
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.systemd1
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.timedate1
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.timesync1
+# github.com/linuxdeepin/go-gir v0.0.0-20251204113853-1873b5530f50
+## explicit; go 1.20
+github.com/linuxdeepin/go-gir/gio-2.0
+github.com/linuxdeepin/go-gir/glib-2.0
+github.com/linuxdeepin/go-gir/gobject-2.0
+github.com/linuxdeepin/go-gir/gudev-1.0
+# github.com/linuxdeepin/go-lib v0.0.0-20260205120541-a1f572ce1442
+## explicit; go 1.15
+github.com/linuxdeepin/go-lib
+github.com/linuxdeepin/go-lib/appinfo
+github.com/linuxdeepin/go-lib/appinfo/desktopappinfo
+github.com/linuxdeepin/go-lib/archive
+github.com/linuxdeepin/go-lib/archive/gzip
+github.com/linuxdeepin/go-lib/archive/utils
+github.com/linuxdeepin/go-lib/asound
+github.com/linuxdeepin/go-lib/backlight/common
+github.com/linuxdeepin/go-lib/backlight/display
+github.com/linuxdeepin/go-lib/cgroup
+github.com/linuxdeepin/go-lib/dbusutil
+github.com/linuxdeepin/go-lib/dbusutil/gsprop
+github.com/linuxdeepin/go-lib/dbusutil/proxy
+github.com/linuxdeepin/go-lib/encoding/kv
+github.com/linuxdeepin/go-lib/gdkpixbuf
+github.com/linuxdeepin/go-lib/gettext
+github.com/linuxdeepin/go-lib/graphic
+github.com/linuxdeepin/go-lib/gsettings
+github.com/linuxdeepin/go-lib/imgutil
+github.com/linuxdeepin/go-lib/keyfile
+github.com/linuxdeepin/go-lib/locale
+github.com/linuxdeepin/go-lib/log
+github.com/linuxdeepin/go-lib/multierr
+github.com/linuxdeepin/go-lib/pinyin
+github.com/linuxdeepin/go-lib/procfs
+github.com/linuxdeepin/go-lib/proxy
+github.com/linuxdeepin/go-lib/pulse
+github.com/linuxdeepin/go-lib/pulse/simple
+github.com/linuxdeepin/go-lib/shell
+github.com/linuxdeepin/go-lib/sound_effect
+github.com/linuxdeepin/go-lib/sound_effect/theme
+github.com/linuxdeepin/go-lib/stb_vorbis
+github.com/linuxdeepin/go-lib/strv
+github.com/linuxdeepin/go-lib/tasker
+github.com/linuxdeepin/go-lib/users/passwd
+github.com/linuxdeepin/go-lib/utils
+github.com/linuxdeepin/go-lib/xdg/basedir
+github.com/linuxdeepin/go-lib/xdg/userdir
+# github.com/linuxdeepin/go-x11-client v0.0.0-20240415051504-c8e43d028ff9
+## explicit
+github.com/linuxdeepin/go-x11-client
+github.com/linuxdeepin/go-x11-client/ext/composite
+github.com/linuxdeepin/go-x11-client/ext/damage
+github.com/linuxdeepin/go-x11-client/ext/dpms
+github.com/linuxdeepin/go-x11-client/ext/ge
+github.com/linuxdeepin/go-x11-client/ext/input
+github.com/linuxdeepin/go-x11-client/ext/randr
+github.com/linuxdeepin/go-x11-client/ext/render
+github.com/linuxdeepin/go-x11-client/ext/screensaver
+github.com/linuxdeepin/go-x11-client/ext/xfixes
+github.com/linuxdeepin/go-x11-client/util/atom
+github.com/linuxdeepin/go-x11-client/util/keybind
+github.com/linuxdeepin/go-x11-client/util/keysyms
+github.com/linuxdeepin/go-x11-client/util/wm/ewmh
+github.com/linuxdeepin/go-x11-client/util/wm/icccm
+# github.com/mdlayher/netlink v1.7.2
+## explicit; go 1.18
+github.com/mdlayher/netlink
+github.com/mdlayher/netlink/nlenc
+# github.com/mdlayher/socket v0.4.1
+## explicit; go 1.20
+github.com/mdlayher/socket
+# github.com/pmezard/go-difflib v1.0.0
+## explicit
+github.com/pmezard/go-difflib/difflib
+# github.com/rickb777/date v1.21.1
+## explicit; go 1.17
+github.com/rickb777/date
+github.com/rickb777/date/gregorian
+github.com/rickb777/date/period
+# github.com/rickb777/plural v1.4.2
+## explicit; go 1.17
+github.com/rickb777/plural
+# github.com/smartystreets/goconvey v1.8.1
+## explicit; go 1.18
+# github.com/stretchr/objx v0.5.2
+## explicit; go 1.20
+github.com/stretchr/objx
+# github.com/stretchr/testify v1.9.0
+## explicit; go 1.17
+github.com/stretchr/testify/assert
+github.com/stretchr/testify/mock
+github.com/stretchr/testify/require
+github.com/stretchr/testify/suite
+# github.com/youpy/go-riff v0.1.0
+## explicit
+github.com/youpy/go-riff
+# github.com/youpy/go-wav v0.3.2
+## explicit; go 1.14
+github.com/youpy/go-wav
+# github.com/zaf/g711 v0.0.0-20220109202201-cf0017bf0359
+## explicit; go 1.17
+github.com/zaf/g711
+# golang.org/x/image v0.10.0
+## explicit; go 1.12
+golang.org/x/image/bmp
+golang.org/x/image/ccitt
+golang.org/x/image/tiff
+golang.org/x/image/tiff/lzw
+# golang.org/x/net v0.27.0
+## explicit; go 1.18
+golang.org/x/net/bpf
+# golang.org/x/sync v0.10.0
+## explicit; go 1.18
+golang.org/x/sync/errgroup
+# golang.org/x/sys v0.26.0
+## explicit; go 1.18
+golang.org/x/sys/unix
+golang.org/x/sys/windows
+# golang.org/x/text v0.21.0
+## explicit; go 1.18
+golang.org/x/text/encoding
+golang.org/x/text/encoding/charmap
+golang.org/x/text/encoding/internal
+golang.org/x/text/encoding/internal/identifier
+golang.org/x/text/transform
+# golang.org/x/xerrors v0.0.0-20240716161551-93cc26a95ae9
+## explicit; go 1.18
+golang.org/x/xerrors
+golang.org/x/xerrors/internal
+# google.golang.org/protobuf v1.34.2
+## explicit; go 1.20
+google.golang.org/protobuf/encoding/prototext
+google.golang.org/protobuf/encoding/protowire
+google.golang.org/protobuf/internal/descfmt
+google.golang.org/protobuf/internal/descopts
+google.golang.org/protobuf/internal/detrand
+google.golang.org/protobuf/internal/editiondefaults
+google.golang.org/protobuf/internal/encoding/defval
+google.golang.org/protobuf/internal/encoding/messageset
+google.golang.org/protobuf/internal/encoding/tag
+google.golang.org/protobuf/internal/encoding/text
+google.golang.org/protobuf/internal/errors
+google.golang.org/protobuf/internal/filedesc
+google.golang.org/protobuf/internal/filetype
+google.golang.org/protobuf/internal/flags
+google.golang.org/protobuf/internal/genid
+google.golang.org/protobuf/internal/impl
+google.golang.org/protobuf/internal/order
+google.golang.org/protobuf/internal/pragma
+google.golang.org/protobuf/internal/set
+google.golang.org/protobuf/internal/strs
+google.golang.org/protobuf/internal/version
+google.golang.org/protobuf/proto
+google.golang.org/protobuf/reflect/protoreflect
+google.golang.org/protobuf/reflect/protoregistry
+google.golang.org/protobuf/runtime/protoiface
+google.golang.org/protobuf/runtime/protoimpl
+# gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
+## explicit; go 1.11
+gopkg.in/check.v1
+# gopkg.in/yaml.v3 v3.0.1
+## explicit
+gopkg.in/yaml.v3
+# github.com/linuxdeepin/dde-api => ../dde-api

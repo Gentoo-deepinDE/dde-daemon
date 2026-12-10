@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+        "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+        "http://www.freedesktop.org/standards/PolicyKit/1.0/policyconfig.dtd">
+<policyconfig>
+    <vendor/>
+    <vendor_url/>
+
+    <action id="org.deepin.dde.daemon.enable-readonly-protection">
+        <description>Enable system read-only protection</description>
+        <message>Authentication required to enable Solid System Read-Only protection</message>
+        <defaults>
+            <allow_any>no</allow_any>
+            <allow_inactive>no</allow_inactive>
+            <allow_active>auth_admin</allow_active>
+        </defaults>
+    </action>
+    <action id="org.deepin.dde.daemon.disable-readonly-protection">
+        <description>Disable system read-only protection</description>
+        <message>Authentication required to disable Solid System Read-Only protection</message>
+        <defaults>
+            <allow_any>no</allow_any>
+            <allow_inactive>no</allow_inactive>
+            <allow_active>auth_admin</allow_active>
+        </defaults>
+    </action>
+
+    <action id="org.deepin.dde.daemon.set-plymouth-theme">
+        <description>Set the plymouth boot theme</description>
+        <message>Authentication is required to change the boot theme</message>
+        <defaults>
+            <allow_any>no</allow_any>
+            <allow_inactive>no</allow_inactive>
+            <allow_active>auth_admin</allow_active>
+        </defaults>
+    </action>
+
+    <action id="org.deepin.dde.daemon.scale-plymouth">
+        <description>Scale the plymouth boot theme</description>
+        <message>Authentication is required to scale the boot theme</message>
+        <defaults>
+            <allow_any>no</allow_any>
+            <allow_inactive>no</allow_inactive>
+            <allow_active>yes</allow_active>
+        </defaults>
+    </action>
+
+</policyconfig>
