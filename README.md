@@ -6,18 +6,20 @@ build-ready source snapshot shared by the Gentoo DDE overlay and the Ubuntu
 
 ## What is in here
 
-- Upstream `dde-daemon` 6.3.0 source code.
-- A complete Go `vendor/` tree, including `dde-api` 6.3.0, so the daemon
+- Upstream `dde-daemon` 6.3.1 source code.
+- A complete Go `vendor/` tree, including `dde-api` 6.3.1, so the daemon
   builds offline.
 - The patches from `dde-overlay` already applied:
   - `01-wallpaper-dirs-mkdir.patch`
   - `03-config-manager-optional.patch`
+  - `04-timedate-missing-etc-timezone.patch`
+  - `0001-remove-gdk-pixbuf-xlib.patch` (applied to the vendored go-lib)
 
 The upstream README is kept as `README.upstream.md` for reference only.
 
 ## Why this repository exists
 
-`dde-daemon` 6.3.0 imports new `dde-api` packages but its released `go.mod`
+`dde-daemon` 6.3.1 imports new `dde-api` packages but its released `go.mod`
 still pins an older pseudo-version.  The daemon also needs the overlay's
 wallpaper and ConfigManager fixes.  Gentoo and Ubuntu must build exactly the
 same tree, so the vendored, patched snapshot is kept here.
@@ -29,7 +31,7 @@ same tree, so the vendored, patched snapshot is kept here.
 | Upstream project | https://github.com/linuxdeepin/dde-daemon |
 | Patch source of truth | https://github.com/Gentoo-deepinDE/dde-overlay (`dde-base/dde-daemon/files/`) |
 | Ubuntu packaging | https://github.com/Gentoo-deepinDE/ubuntu-dde (`packages/dde-daemon/`) |
-| This snapshot | tag `6.3.0` of this repository |
+| This snapshot | tag `6.3.1` of this repository |
 
 ## Building
 
