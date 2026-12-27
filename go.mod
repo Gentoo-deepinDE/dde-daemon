@@ -30,6 +30,7 @@ require (
 	github.com/kr/pretty v0.2.1 // indirect
 	github.com/kr/text v0.1.0 // indirect
 	github.com/mdlayher/socket v0.4.1 // indirect
+	github.com/mozillazg/go-pinyin v0.19.0 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/rickb777/plural v1.4.2 // indirect
 	github.com/smartystreets/goconvey v1.8.1 // indirect
