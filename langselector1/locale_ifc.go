@@ -25,10 +25,9 @@ func (*LangSelector) GetInterfaceName() string {
 	return dbusInterface
 }
 
-// Set user desktop environment locale, the new locale will work after relogin.
-// (Notice: this locale is only for the current user.)
+// Set the system locale; the new locale will work after relogin.
 //
-// 设置用户会话的 locale，注销后生效，此改变只对当前用户生效。
+// 设置系统 locale，注销后生效。
 //
 // locale: see '/etc/locale.gen'
 func (lang *LangSelector) SetLocale(locale string) *dbus.Error {

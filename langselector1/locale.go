@@ -275,20 +275,22 @@ func isNetworkEnable() (bool, error) {
 }
 
 func getCurrentUserLocale() (locale string) {
-	locale, _ = userenv.Get("LANG")
-	if locale == "" {
-		files := []string{
-			systemLocaleFile,
-			systemdLocaleFile, // It is used by systemd to store system-wide locale settings
-		}
+	// The desktop language is system-wide; prefer the system locale file
+	// over any legacy per-user .dde_env value.
+	files := []string{
+		systemdLocaleFile, // It is used by systemd to store system-wide locale settings
+		systemLocaleFile,
+	}
 
-		for _, file := range files {
-			locale, _ = getLocaleFromFile(file)
-			if locale != "" {
-				// get locale success
-				break
-			}
+	for _, file := range files {
+		locale, _ = getLocaleFromFile(file)
+		if locale != "" {
+			// get locale success
+			break
 		}
+	}
+	if locale == "" {
+		locale, _ = userenv.Get("LANG")
 	}
 	if locale == "" {
 		return defaultLocale
@@ -436,12 +438,15 @@ func (lang *LangSelector) setLocale(locale string) {
 		logger.Debug("generate locale success")
 	}
 
-	err = writeUserLocale(locale)
+	// Language changes are system-wide: update /etc/locale.conf through the
+	// privileged locale helper so X11 and Wayland/Treeland both follow it.
+	err = lang.helper.SetLocale(0, locale)
 	if err != nil {
-		logger.Warning("failed to write user locale:", err)
+		logger.Warning("failed to set system locale:", err)
 		lang.setLocaleFailed(oldLocale)
 		return
 	}
+	logger.Debug("set system locale success")
 
 	// sync user locale to accounts daemon
 	err = syncUserLocale(locale)
